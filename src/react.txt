@@ -1,0 +1,1 @@
+state: it's an object that stores the values in the component
