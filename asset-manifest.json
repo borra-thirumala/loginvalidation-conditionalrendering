@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/loginvalidation-conditionalrendering/static/css/main.e6c13ad2.css",
+    "main.js": "/loginvalidation-conditionalrendering/static/js/main.f17bf548.js",
+    "static/js/453.3ff174ef.chunk.js": "/loginvalidation-conditionalrendering/static/js/453.3ff174ef.chunk.js",
+    "index.html": "/loginvalidation-conditionalrendering/index.html",
+    "main.e6c13ad2.css.map": "/loginvalidation-conditionalrendering/static/css/main.e6c13ad2.css.map",
+    "main.f17bf548.js.map": "/loginvalidation-conditionalrendering/static/js/main.f17bf548.js.map",
+    "453.3ff174ef.chunk.js.map": "/loginvalidation-conditionalrendering/static/js/453.3ff174ef.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.f17bf548.js"
+  ]
+}
